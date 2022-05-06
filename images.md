@@ -1,5 +1,7 @@
 1. 페어 이미지
-![image](https://user-images.githubusercontent.com/46641538/167101777-695b1104-593b-47dc-b7a7-a169f7cd10ae.png)
+![KakaoTalk_Photo_2022-05-06-17-23-06 002](https://user-images.githubusercontent.com/52737532/167102188-cfe72eba-69d0-4241-bdad-253cdd31287a.jpeg)
+
 
 2. 프로젝트 이미지 
-![image](https://user-images.githubusercontent.com/46641538/167101871-10f2d557-814b-4104-9181-09eea2a4d306.png)
+![KakaoTalk_Photo_2022-05-06-17-23-05 001](https://user-images.githubusercontent.com/52737532/167102215-15798e5e-d012-4ae6-931c-ec7a16e589c9.jpeg)
+
