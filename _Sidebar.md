@@ -5,3 +5,4 @@
 - [22.07.04](https://github.com/woowacourse/Branding/wiki/22.07.04)
 - [22.07.11](https://github.com/woowacourse/Branding/wiki/22.07.11)
 - [22.07.18](https://github.com/woowacourse/Branding/wiki/22.07.18)
+- [22.07.25](https://github.com/woowacourse/Branding/wiki/22.07.25)
