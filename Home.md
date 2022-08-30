@@ -13,3 +13,4 @@
 - [22.08.01](https://github.com/woowacourse/Branding/wiki/22.08.01)
 - [22.08.08](https://github.com/woowacourse/Branding/wiki/22.08.08)
 - [22.08.16](https://github.com/woowacourse/Branding/wiki/22.08.16)
+- [22.08.30](https://github.com/woowacourse/Branding/wiki/22.08.30)
