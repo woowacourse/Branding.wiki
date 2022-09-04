@@ -14,3 +14,6 @@
 - [22.08.08](https://github.com/woowacourse/Branding/wiki/22.08.08)
 - [22.08.16](https://github.com/woowacourse/Branding/wiki/22.08.16)
 - [22.08.30](https://github.com/woowacourse/Branding/wiki/22.08.30)
+
+## 테코블
+- [테코블 개편 의견 조사 및 게시글 작성 지원 정리](https://github.com/woowacourse/Branding/wiki/테코블-개편-의견-조사-및-게시글-작성-지원-정리)
