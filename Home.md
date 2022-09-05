@@ -6,6 +6,9 @@
 - [크루들 사진](https://drive.google.com/drive/folders/1nLIKN0Es1l1cZ0L7lSWar-K8eta0Lnln)
 
 ## 주간회의
+### 발표 순서
+![image (3)](https://user-images.githubusercontent.com/47649580/177096614-17238c9a-3d84-4c6c-9f01-2f8b8f124c07.png)
+
 - [22.07.04](https://github.com/woowacourse/Branding/wiki/22.07.04)
 - [22.07.11](https://github.com/woowacourse/Branding/wiki/22.07.11)
 - [22.07.18](https://github.com/woowacourse/Branding/wiki/22.07.18)
