@@ -23,6 +23,7 @@
 - [22.09.26](https://github.com/woowacourse/Branding/wiki/22.09.26)
 - [22.10.04](https://github.com/woowacourse/Branding/wiki/22.10.04)
 - [22.10.11](https://github.com/woowacourse/Branding/wiki/22.10.11)
+- [22.10.17](https://github.com/woowacourse/Branding/wiki/22.10.17)
 
 ## 테코블
 - [테코블 개편 의견 조사 및 게시글 작성 지원 정리](https://github.com/woowacourse/Branding/wiki/테코블-개편-의견-조사-및-게시글-작성-지원-정리)
