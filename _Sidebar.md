@@ -3,7 +3,7 @@
 - [테코톡 템플릿](https://github.com/woowacourse/Branding/wiki/%ED%85%8C%EC%BD%94%ED%86%A1-%ED%85%9C%ED%94%8C%EB%A6%BF)
 - [근로 가이드](https://github.com/woowacourse/Branding/wiki/%EB%B8%8C%EB%9E%9C%EB%94%A9-%EA%B7%BC%EB%A1%9C-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [테코톡 진행 가이드](https://github.com/woowacourse/Branding/wiki/%ED%85%8C%EC%BD%94%ED%86%A1-%EC%A7%84%ED%96%89-%EA%B0%80%EC%9D%B4%EB%93%9C)
-## 주간회의
+## 4기 주간회의
 - [22.07.04](https://github.com/woowacourse/Branding/wiki/22.07.04)
 - [22.07.11](https://github.com/woowacourse/Branding/wiki/22.07.11)
 - [22.07.18](https://github.com/woowacourse/Branding/wiki/22.07.18)
@@ -24,6 +24,8 @@
 - [22.11.07](https://github.com/woowacourse/Branding/wiki/22.11.07)
 - [22.11.14](https://github.com/woowacourse/Branding/wiki/22.11.14)
 - [22.11.21](https://github.com/woowacourse/Branding/wiki/22.11.21)
+
+## 5기 주간회의
 
 ## 테코블
 - [테코블 개편 의견 조사 및 게시글 작성 지원 정리](https://github.com/woowacourse/Branding/wiki/%ED%85%8C%EC%BD%94%EB%B8%94-%EA%B0%9C%ED%8E%B8-%EC%9D%98%EA%B2%AC-%EC%A1%B0%EC%82%AC-%EB%B0%8F-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%9E%91%EC%84%B1-%EC%A7%80%EC%9B%90-%EC%A0%95%EB%A6%AC)
