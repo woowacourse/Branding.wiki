@@ -37,6 +37,7 @@
 - [23.07.10](https://github.com/woowacourse/Branding/wiki/23.07.10)
 - [23.07.17](https://github.com/woowacourse/Branding/wiki/23.07.17)
 - [23.07.24](https://github.com/woowacourse/Branding/wiki/23.07.24)
+- [23.08.07](https://github.com/woowacourse/Branding/wiki/22.08.07)
 
 ## 테코블
 - [테코블 개편 의견 조사 및 게시글 작성 지원 정리](https://github.com/woowacourse/Branding/wiki/%ED%85%8C%EC%BD%94%EB%B8%94-%EA%B0%9C%ED%8E%B8-%EC%9D%98%EA%B2%AC-%EC%A1%B0%EC%82%AC-%EB%B0%8F-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%9E%91%EC%84%B1-%EC%A7%80%EC%9B%90-%EC%A0%95%EB%A6%AC)
