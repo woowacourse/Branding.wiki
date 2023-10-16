@@ -46,6 +46,7 @@
 - [23.09.25](https://github.com/woowacourse/Branding/wiki/23.09.25)
 - [23.10.04](https://github.com/woowacourse/Branding/wiki/23.10.04)
 - [23.10.11](https://github.com/woowacourse/Branding/wiki/23.10.11)
+- [23.10.16](https://github.com/woowacourse/Branding/wiki/23.10.16)
 
 
 ## 테코블
